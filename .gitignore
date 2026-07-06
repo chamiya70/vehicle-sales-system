@@ -4,10 +4,8 @@ backend/node_modules/
 frontend/node_modules/
 
 # Environment files
-.env
 backend/.env
 frontend/.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -29,3 +27,4 @@ yarn-error.log*
 # OS files
 .DS_Store
 Thumbs.db  
+config.bat
